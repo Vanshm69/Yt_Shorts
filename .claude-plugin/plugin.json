@@ -1,0 +1,12 @@
+{
+  "name": "animated-shorts",
+  "description": "Make viral-style animated YouTube Shorts in code: flat 2D characters lit inside a colourful 3D world (three.js + Remotion), measured frame by frame against a reference channel.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vanshm69",
+    "url": "https://github.com/Vanshm69"
+  },
+  "homepage": "https://github.com/Vanshm69/Yt_Shorts",
+  "repository": "https://github.com/Vanshm69/Yt_Shorts",
+  "keywords": ["youtube-shorts", "animation", "remotion", "threejs", "video"]
+}

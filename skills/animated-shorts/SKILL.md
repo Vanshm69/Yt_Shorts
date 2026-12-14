@@ -31,7 +31,7 @@ A plain "analyze this video" samples a few frames. The look lives in the tiny st
 animation, small camera drifts, shading and light changes — which only shows at full frame rate.
 
 ```
-python ~/.claude/skills/animated-shorts/scripts/measure.py refs --out analysis/ref
+python ${CLAUDE_SKILL_DIR}/scripts/measure.py refs --out analysis/ref
 ```
 Per video it writes contact sheets (60 frames = 2 s per image; frame = (sheet-1)*60 + row*10 + col), a
 per-frame CSV and a summary; `summary_all.json` holds the averages. It measures:
@@ -78,7 +78,7 @@ scenery; characters are ~3 heads tall; and it runs word-by-word captions at 70% 
 
 ## Phase 3 — Script formula
 
-Transcribe the originals with `python ~/.claude/skills/animated-shorts/scripts/transcribe.py refs`
+Transcribe the originals with `python ${CLAUDE_SKILL_DIR}/scripts/transcribe.py refs`
 (local faster-whisper, word timings; `pip install faster-whisper`; it resumes if stopped) and
 confirm the formula holds for your channel:
 1. **Hook = one sentence containing a paradox.** No intro, no setup.

@@ -15,8 +15,23 @@ The skill (`skills/animated-shorts`) walks Claude through:
 
 ## Install
 
-The skill must sit at `~/.claude/skills/animated-shorts`, because `SKILL.md` runs its scripts from
-that path.
+### As a Claude Code plugin (recommended)
+
+In Claude Code, run:
+
+```
+/plugin marketplace add Vanshm69/Yt_Shorts
+/plugin install animated-shorts@yt-shorts
+```
+
+Restart Claude Code, or run `/reload-plugins`, to load it. The skill then loads on its own when you
+ask for an animated short, or you can call it with `/animated-shorts:animated-shorts`.
+
+To get updates later, run `/plugin marketplace update yt-shorts`.
+
+### As a plain skill
+
+Copy the skill folder into your skills directory instead.
 
 **macOS / Linux**
 
@@ -34,12 +49,8 @@ New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse Yt_Shorts\skills\animated-shorts "$HOME\.claude\skills\"
 ```
 
-Start a new Claude Code session afterwards. The skill loads on its own when you ask for an
-animated short, or you can call it with `/animated-shorts`.
-
-To install it for one project only, copy the folder into that project's `.claude/skills/` instead.
-The script commands in `SKILL.md` still point at `~/.claude/skills/animated-shorts/scripts/`, so
-change those paths if you do this.
+Start a new Claude Code session afterwards, then call it with `/animated-shorts`. To install it for
+one project only, copy the folder into that project's `.claude/skills/` instead.
 
 ## Requirements
 
@@ -56,18 +67,24 @@ skill) for its three.js section. Install that skill too if you don't have it.
 
 ## Using the scripts on their own
 
+Replace `<skill>` with the skill's folder: `~/.claude/skills/animated-shorts` for a plain install,
+or the plugin's `skills/animated-shorts` folder under `~/.claude/plugins/` for a plugin install.
+
 ```bash
 # Measure a folder of shorts, or compare your render with the references
-python ~/.claude/skills/animated-shorts/scripts/measure.py refs --out analysis/ref
-python ~/.claude/skills/animated-shorts/scripts/measure.py --compare analysis/ref/summary_all.json analysis/mine/summary_all.json
+python <skill>/scripts/measure.py refs --out analysis/ref
+python <skill>/scripts/measure.py --compare analysis/ref/summary_all.json analysis/mine/summary_all.json
 
 # Transcribe refs/*.mp4 with word timings into analysis/transcripts/
-python ~/.claude/skills/animated-shorts/scripts/transcribe.py refs
+python <skill>/scripts/transcribe.py refs
 ```
 
 ## What's in the folder
 
 ```
+.claude-plugin/
+├── plugin.json                   plugin manifest
+└── marketplace.json              lets /plugin marketplace add install it from this repo
 skills/animated-shorts/
 ├── SKILL.md                      the method, phase by phase
 ├── scripts/
