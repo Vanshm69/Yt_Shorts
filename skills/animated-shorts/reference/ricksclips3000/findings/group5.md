@@ -1,0 +1,73 @@
+# Group 5 findings: videos 17, 18, 19, 20
+
+Method: every contact sheet of all 4 videos was read (17: 39 sheets, 18: 32, 19: 30, 20: 29 = 130 sheets, 7,749 frames). Frame = (sheet-1)*60 + row*10 + col. Numbers from summary.json / frames.csv are quoted as measured; visual claims cite frame ranges as read off the sheets (accuracy about +-2 frames).
+
+## Measured totals (summary.json)
+
+| video | sec | frames | detector cuts | s/shot (detector) | % frames moving | luma | contrast | sat | near-black % | shadow tint |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 17 | 77.81 | 2334 | 4 | 15.56 | 73.5 | 0.357 | 0.204 | 0.529 | 4.00 | +0.115 |
+| 18 | 63.29 | 1898 | 9 | 6.33 | 76.2 | 0.412 | - | 0.457 | 2.06 | +0.030 |
+| 19 | 59.53 | 1785 | 3 | 14.88 | 81.5 | 0.406 | - | 0.521 | 0.21 | +0.044 |
+| 20 | 57.75 | 1732 | 2 | 19.25 | 71.8 | 0.509 | - | 0.452 | 0.14 | +0.061 |
+
+Detector events: 17: 2138-2141. 18: 334-335, 1449-1454, 1806. 19: 1207-1209. 20: 713, 715.
+
+---
+
+## Video 17 (t3OXkhlI6NQ) - "He sold his happiest memories"
+
+1. Cuts/transitions. All 4 detector frames (2138-2141) are one 10-20 frame dissolve (2126-2145), not a hard cut. Read off the sheets: 21 scene changes, every one a dissolve of 10-26 frames, none hard: 160-185, 186-199, 246-265, 473-485 (luma 0.31 -> 0.63), 556-570, 683-700, 709-725 (with vertical smear), 832-845, 946-955, 1065-1079, 1162-1188 (zoom into a polaroid, match dissolve), 1265-1275, 1326-1345, 1412-1425, 1494-1505, 1625-1642, 1670-1680, 1735-1745, 1950-1975 (glow white-out), 2126-2145. So the detector caught 1 of 21 transitions. Most dissolves start while the camera is still moving (push or tilt), so the move carries across the blend.
+2. Camera. 25 motion runs of 8+ frames (frames.csv). Largest: 291-304 dx +47.8, 1764-1798 dx +50.2, 2216-2250 dx -61.5, 2255-2288 dy -22.7. Typical move 14-35 frames, eased in and out (no constant-speed moves seen). Push-in at 23-34 in the opening. Shot sizes: medium close on 1-2 characters most of the time; wides for the city/rain moments. Characters' heads sit in the upper 25-45% of frame; caption band at about 70% height is kept clear of faces.
+3. Characters. Flat 2D: flat fill, thick near-black outline, round heads, dot or ring eyes, stick limbs about 1/10 of head width. Head is 1/3-1/2 of body height. They take the scene light colour (cool blue in the hospital; orange/blue alternation 1520-1620). Blinks 2-3 frames (0-2, 795-797, 1842-1844, 2163-2164). Actions are stepped, few drawings (frog jump 1200-1240, bike fall 385-388).
+4. World. 3D-rendered: wood grain, water caustics, wet reflective streets, rain, volumetric light shafts, bloom, depth of field. Text painted on props in the world. Sets outlined lightly, softer than characters.
+5. Colour/light. Night scenes deep blue/purple plus warm practical lamps (green pendant lamp in the shop at 0-89); memory/rich scenes sunny cyan/yellow. Per-sheet luma: 0.14 at sheet 2, 0.63-0.70 at sheets 9-12; near-black 18-21% on sheets 15, 23, 30-31 (darkest video of the four, 4.0% overall). Glow white-out at 1950-1975.
+6. Text. Captions white bold sans (Arial Black-like), thin dark outline, centred at about 70% height, 1-2 words, change every 4-15 frames, no pop or scale animation. In-world labels only; no title card.
+7. First 3 s (0-89): red-haired boy at a counter in a dark blue shop, green pendant lamp, hooded figure; captions "He / sold / his / happiest"; push-in/tilt 23-34 to a glowing memory card. Last 3 s (2244-2333): two-shot, blue + warm light, slow crane up, captions "every / single / one."; no end card, ends on the move.
+8. Premium cues: never a hard cut; constant eased camera motion; coloured light that changes per scene and tints the flat characters; volumetric shafts, bloom, DOF, rain/reflections.
+
+## Video 18 (DEe0iKH4KIw) - scratchcard numbers
+
+1. Cuts/transitions. 3 detector events, all dissolves: 334 (dissolve 327-345), 1449-1454 (map -> dark green office, luma 0.74 -> 0.28), 1806 (office -> store, dissolve 1802-1810, luma flat 0.55). Other scene changes seen on the sheets, all dissolves 8-20 frames: 194-210, 247-270, 840-845, 890-899, 950-959, 1275-1285, 1347-1355, 1505-1515 (match dissolve: phone speaker -> headset of lottery security man). Total about 13 transitions; detector caught 3. One whip-like fast pan 1236-1249, and fast push-ins at 520-540 and 1490-1499 used as energy beats instead of cuts.
+2. Camera. 16 motion runs. Largest: 968-999 dy +82.8 (tilt down a wall of cards), 648-676 dy +47.7 (crane down in factory), 1572-1587 dx +46.4. Push-in 43-59 in the hook, 1188-1199, 1650-1679; pull-backs 1530-1555, 1740-1750. Moves 10-35 frames, eased.
+3. Characters. Brown hair, white round face, yellow bean body, blue tie, red lanyard. Blinks 2 frames (24-25, 46-47, 917-918, 940-941). Expressions: neutral, smug, wide ring-eye surprise (922-930), big grin with jump (1311-1316). Character is relit by props: gold at 63-70, green at 105-119. Thrown-out arc 220-236; walk cycle with leg swing carrying a DESK STUFF box at the end.
+4. World. 3D offices, factory, apartment, store. In-world diagrams: number grid where numbers highlight one by one in neon then reset to gold (1020-1139), pencil strike-through 1200-1235, road map with gas icons changing colour, red circle 1420-1430, coins pop.
+5. Colour/light. Night office with desk lamp opening; sheet 8 near-black 24%; sheet 24 luma 0.74 with cool tint -0.29 (bright map); dark green office 0.28. Prop glows (gold, green) light the face.
+6. Text. Same caption style; 1-3 words ("Every card", "the lottery.", "clean them out."). In-world text: "$500 winner", "GAME CLOSED", "DESK STUFF".
+7. First 3 s (0-89): office counter at night, desk lamp; 0-2 he slams two scratchcards down (motion smear); captions "Look at / these / two / scratchcards."; push-in 43-59; card glows gold 63-70. Last 3 s (1840-1897): convenience store, red-shirt clerk, "GAME CLOSED" sign, he walks in with box, stops smug; "from / every / store."; last frame 1897, no end card.
+8. Premium cues: diagrams built inside the 3D set rather than 2D overlays; match dissolves; prop light recolouring the character.
+
+## Video 19 (GM9UKnZ6JFw) - buried alive with a bell
+
+1. Cuts/transitions. 1 detector event, 1207-1209 = dissolve to certificate close-up (sat 0.48 -> 0.33). Dissolves read off the sheets: 300-310, 405-425, 525-545 (through a window, match), 565-575, 650-660, 710-719, 825-845, 870-885, 1115-1125, 1205-1210, 1237-1243, 1388-1395, 1468-1473, 1528-1535, 1577-1585. About 15 transitions, 0 hard cuts.
+2. Camera. 26 motion runs, the most motion of the four (81.5% moving). Largest: 47-64 dy -84.1 (crane into grave), 318-332 dy -65 (tilt up), 1737-1770 dy -68. Push 260-299, 500-530, 840-880 (slow, 40 frames); trucks 900-915, 1025-1045, ending truck right 1740-1784. Static held cutaway diagram 120-239 (120 frames, the longest still in the video).
+3. Characters. Same construction. Sweat drops and mouth-flap talking in two-shots (565-650). Wife character close-up with a band of moonlight across the eyes (945-959). Skip-off walk 1365-1375.
+4. World. Graveyard, snowy town, attic, house interior. Cross-section diagram (soil layers, coffin, bell post, neighbour in window) 120-239. Particles: snow falling off roof 344-359, dirt 1330-1345, flying bills 1160-1170. Practicals: porch lights switch on one by one 548-575; house window warms 382-385.
+5. Colour/light. Opening sunset: purple-pink sky gradient, golden grass. Lighting shift during a move 100-119 (grass to green, sky to purple). Night interiors luma 0.19-0.21 (sheets 15-16) lit by candle orange + moonlight blue. Sunny day for the twist 1115+. Time-of-day shift in-shot 1560-1580 (window light blue -> warm sunrise). Sheets 28-29 luma 0.67-0.70.
+6. Text. Same caption style, 1-2 words. Props: "S. HOLT" grave, death certificate, "FINAL NOTICE", "PAY UP", "WEST" sign, morse practice chart.
+7. First 3 s (0-89): sunset farm graveyard, red-haired man in black suit shaking hands with gravedigger beside an open grave; "They / buried / a man / alive / with / a bell"; crane/tilt down into grave 12-35, top-down coffin 30-89, tilt up the string to the bell 60-80. Last 3 s (1740-1784): slow truck right, wife smirks, "house / was all / hers."; last frame 1784, no end card.
+8. Premium cues: lighting changes inside a single shot; every location has a warm vs cool light pair; particles on key beats.
+
+## Video 20 (VKsamN3Fk4U) - clerk steals a winning ticket
+
+1. Cuts/transitions. Detector 713 and 715 are one dissolve 707-715 (bedroom window -> red car on road; luma 0.57 -> 0.48, sat 0.34 -> 0.47 gradual). Transitions read off the sheets: 232-239 (over-shoulder), 315-321 (to trash can), 370-374 (trash -> vignetted close-up), 426-432 (ticket -> wallet), 512-519 (Kyle -> moonlit dream boat), 649-659 (pull back: the boat scene shrinks into a fishbowl beside the sleeping Kyle, "in his head." - frame-in-frame reveal, no dissolve), 707-715, 764-779 (car -> prize-claims office), 973-985 (office -> "OUR WINNERS" waiting room), 1307-1319 (pull back: the scene becomes a photo pinned on a corkboard, frame-in-frame again), 1535-1545 (board -> top-down tackle box), 1630-1645 (zoom into bucket hat -> store exterior), 1665-1679 (exterior -> clerk interior). 13 transitions, 0 hard cuts; 2 of them are frame-in-frame pull-backs.
+2. Camera. 18 motion runs. 482-498 dy -139 = fast tilt up from wallet to Kyle's smiling face. 1593-1601 max speed 78, dy +205 = fast move as the tackle box flies open full of tickets (fastest move of the four videos, 9 frames). 1455-1470 dy -65.6 tilt up the mugshot wall. Push 33-60 in the hook; slow push 834-850 on the claims lady. Sheets 15-22 (840-1319) bright (luma 0.62-0.71) and almost static: two held mediums of 140 and 340 frames where only the characters act.
+3. Characters. Kyle: brown hair with a curl, white round head, red polo, name badge. Expressions counted on the sheets: neutral, smug half-lid (374-392), ring-eye grin (393-399, 411), closed-eye happy (490-510), sweat drop (120-125), toothy cheer with arms up (1036-1259), wink (1262-1266), ring-eye shock (1268-1275), frown (1280-1319) - at least 8. Blinks 2 frames (~40-41, 84-85). Claims lady: glasses, curly orange hair, 6+ mouth shapes. Walk: back view, leg swing, 1645-1660 (agent with tackle box).
+4. World. Bait shop (green wall, wood panels, checker floor), trash can with flying trash particles 321-369, moonlit boat with lily pads, castle, fireworks 630-650, bedroom with fishbowl and pizza box, red car on country road, prize-claims office with glass and stars, yellow "OUR WINNERS" waiting room, corkboard with mugshot photos split "CLERKS" vs "EVERYONE ELSE" (in-world chart, 1320-1499), top-down tackle box "GONE FISHIN'", bait-gas exterior at night. Spotlight vignette close-up 374-425 (dark surround, round lit area).
+5. Colour/light. Dream: purple/pink sky, huge pale moon, blue water (sheets 9-11). Bedroom deep blue with warm bulb; window shifts blue -> pink dawn 690-719 then sunrise drive pink -> clear blue day 730-745 (time-of-day shift across two shots). Corkboard lit by diagonal blind shadows (blue/orange stripes) 1320-1560. Near-black only 0.14%: brightest, least-black video.
+6. Text. Captions mostly 1 word ("deep", "in the", "trash", "can,", "fishing"), at most 3 ("the next morning,"), white bold sans, thin dark outline, about 70% height, change every 5-15 frames, no animation. In-world labels: "REEL BIG CASH", "WINNER! $1,000,000", "KYLE", "FINDERS KEEPERS", "PRIZE CLAIMS", "OUR WINNERS", "KYLE - LAKE RD", "CLERKS", "EVERYONE ELSE", "GONE FISHIN'", "BAIT - GAS", "TRAINEE".
+7. First 3 s (0-89): cashier KYLE at bait-shop lottery counter, green wall, warm pendant lamp, "LIVE BAIT" counter; captions "He / scanned / a / customer's / lottery / ticket,"; push-in 33-55 then fast push down past his chest to the scanner on a "REEL BIG CASH" ticket (red scan light). Last 3 s (1642-1731): bait-gas exterior at night, agent in bucket hat walks in (back view), dissolve 1665-1679 to a new clerk ("TRAINEE") at the counter, over-shoulder past the agent's hat, slow push; agent's hat exits 1717-1720; clerk's smug squint; caption "customers."; last frame 1731, no end card.
+8. Premium cues: two frame-in-frame reveals (fishbowl, pinned photo) instead of transitions; story told in readable props; strong light-colour identity per location.
+
+---
+
+## Across all 4 videos (measured rules)
+
+- Transitions: about 62 scene changes counted on the sheets (17: 21, 18: ~13, 19: ~15, 20: 13); 0 hard cuts seen. All are dissolves of 8-26 frames (most 10-20), usually started during a push or tilt. The detector caught 10 events (16 frames), all part of dissolves; it missed about 50. Special transitions: match dissolves (17:1162 polaroid, 18:1505 phone -> headset, 19:525 window) and frame-in-frame pull-backs (20:649 fishbowl, 20:1307 pinned photo).
+- Camera: moving 71.8-81.5% of frames. 16-26 motion runs per video. Moves last 10-40 frames with ease in/out; hook push-in inside the first 2 s in all 4 (17: 23-34, 18: 43-59, 19: 12-35, 20: 33-60). Fast whips/pushes (9-15 frames) mark big beats (18:1236-1249, 20:1593-1601). Longest holds are on dialogue/diagram mediums (19: 120 frames; 20: up to ~340 frames with only character animation).
+- Framing: 9:16; faces in the upper 25-45% of frame; caption band at about 70% height kept clear.
+- Characters: flat 2D, flat fill, thick near-black outline, round head 1/3-1/2 of body height, stick limbs about 1/10 head width, bean bodies; they take the scene's light colour. Blinks 2-3 frames. 6-8+ expressions per lead (neutral, smug half-lid, ring-eye shock, closed-eye happy, toothy grin, wink, frown, sweat drop). Stepped action, few drawings; back-view leg-swing walks.
+- World: full 3D sets with textures (wood, tile, carpet), volumetric light, bloom, DOF, particles (rain, snow, dirt, trash, fireworks, bills). Explanations are diagrams built into the set (number grid, map, cross-section, mugshot board), never flat overlays.
+- Colour/light: each location has a warm practical vs cool ambient pair; night = deep blue/purple, payoff/day = saturated cyan/yellow. Saturation 0.45-0.53; near-black 0.14-4.0% (pure black rare except outlines). Lighting changes inside shots (19:100-119, 19:1560-1580, 20:690-745).
+- Captions: white bold sans (Arial Black-like), thin dark outline, centred at about 70% height, 1-3 words (often 1), change every 4-20 frames, no animation. No title cards, no end cards.
+- Openings: start mid-action on a character close/medium in a lit set, a hook line of 4-6 caption chunks in the first 3 s. Endings: slow drift on a final character reaction with the last 2-3 words; the video just stops.
